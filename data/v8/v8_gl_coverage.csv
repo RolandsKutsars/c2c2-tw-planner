@@ -1,0 +1,52 @@
+﻿player,player_id,unit,base_id,ultimate_unlocked,candidate_count,full_team_options,def_assigned,off_allocated,fallback_available,status
+bigD,09MugGdNTgWIBXUxjKT32Q,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,False,4,4,False,True,False,OFF
+Bwem,aWNduu08QX6gzieVrjIBJA,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+Bwem,aWNduu08QX6gzieVrjIBJA,Jedi Master Kenobi,JEDIMASTERKENOBI,False,4,4,False,False,False,CANDIDATE_ONLY
+Bwem,aWNduu08QX6gzieVrjIBJA,Lord Vader,LORDVADER,True,1,0,False,False,False,CANDIDATE_ONLY
+Bwem,aWNduu08QX6gzieVrjIBJA,Rey,GLREY,True,1,1,True,False,False,DEF
+Dar7hMa1ak,zYPa8uVcTcK3SyRDSGZzjA,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+darts,pY37qiEIQkSag8z3Q4j-_g,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,False,1,0,False,False,False,CANDIDATE_ONLY
+HappyPeanut,Y_taQ5DHSGqv6JJjhK_a1g,Ahsoka Tano,GLAHSOKATANO,False,1,1,False,False,True,CANDIDATE_ONLY
+HappyPeanut,Y_taQ5DHSGqv6JJjhK_a1g,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+HappyPeanut,Y_taQ5DHSGqv6JJjhK_a1g,Jedi Master Kenobi,JEDIMASTERKENOBI,True,4,4,False,False,False,CANDIDATE_ONLY
+HappyPeanut,Y_taQ5DHSGqv6JJjhK_a1g,Lord Vader,LORDVADER,True,1,0,False,False,False,CANDIDATE_ONLY
+HappyPeanut,Y_taQ5DHSGqv6JJjhK_a1g,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Jedi Master Luke Skywalker,GRANDMASTERLUKE,True,4,4,False,True,False,OFF
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Rey,GLREY,True,1,1,True,False,False,DEF
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Jedi Master Kenobi,JEDIMASTERKENOBI,True,4,4,False,False,False,CANDIDATE_ONLY
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Jabba the Hutt,JABBATHEHUTT,True,1,0,False,False,False,CANDIDATE_ONLY
+Kol Congremed,0-V3TEnvSMibdYHqwb37KA,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+Like my father before me,zvdtQ-B7RXS_iLcSbhkfXA,Jedi Master Luke Skywalker,GRANDMASTERLUKE,True,4,4,False,True,False,OFF
+Like my father before me,zvdtQ-B7RXS_iLcSbhkfXA,Leia Organa,GLLEIA,True,1,1,False,True,True,OFF
+Mol Eliza,b0aeE8CtTvqYlDeLQRYZXQ,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,False,False,CANDIDATE_ONLY
+Mol Eliza,b0aeE8CtTvqYlDeLQRYZXQ,Leia Organa,GLLEIA,True,1,1,False,True,True,OFF
+Moroz,MvCPdm2OTsOVSCYiLw9nYw,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+mr mr,eEmtHhhKSJ6632RweNaVfw,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,False,4,4,False,True,False,OFF
+natvMan,ye7eo8RfTSClvwikN0VpCQ,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+natvMan,ye7eo8RfTSClvwikN0VpCQ,Leia Organa,GLLEIA,False,1,1,False,True,True,OFF
+Obi Juan,PsUPXSjHRLqfIYLAvx-6Kg,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,False,4,4,False,True,False,OFF
+Obi Juan,PsUPXSjHRLqfIYLAvx-6Kg,Jedi Master Kenobi,JEDIMASTERKENOBI,False,1,0,False,False,False,CANDIDATE_ONLY
+Philhar,lnw1VnKUS-2vxxN3llZ4Eg,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,False,4,4,False,True,False,OFF
+Philhar,lnw1VnKUS-2vxxN3llZ4Eg,Jedi Master Kenobi,JEDIMASTERKENOBI,False,4,4,False,False,False,CANDIDATE_ONLY
+R ID,QbyNm-uPQ9WX43kc5A1e4g,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+R ID,QbyNm-uPQ9WX43kc5A1e4g,Rey,GLREY,False,1,1,True,False,False,DEF
+Ren,_IfrfEIAR1myNLVXeUxwhQ,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Ahsoka Tano,GLAHSOKATANO,True,1,1,False,False,True,CANDIDATE_ONLY
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Jedi Master Luke Skywalker,GRANDMASTERLUKE,True,4,4,False,True,False,OFF
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Rey,GLREY,True,1,1,True,False,False,DEF
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,True,False,OFF
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Jedi Master Kenobi,JEDIMASTERKENOBI,True,4,4,False,True,False,OFF
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Lord Vader,LORDVADER,True,1,0,False,False,False,CANDIDATE_ONLY
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Jabba the Hutt,JABBATHEHUTT,True,1,0,False,False,False,CANDIDATE_ONLY
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+Rhil Margos,Cu1kviReR5WOXvBEpxu1IA,Leia Organa,GLLEIA,True,1,1,False,False,True,CANDIDATE_ONLY
+Russio,z5i2TfjJR0aIwmVklrURQQ,Leia Organa,GLLEIA,False,1,1,False,True,True,OFF
+Seven of Nine,h0GSu-HMRqqm9iIMp1O_SQ,Rey,GLREY,True,1,1,True,False,False,DEF
+Seven of Nine,h0GSu-HMRqqm9iIMp1O_SQ,Leia Organa,GLLEIA,True,1,1,False,True,True,OFF
+SkywalkerLegacy,Wm4TLfUjTQW4JQQo44UhQw,Jedi Master Kenobi,JEDIMASTERKENOBI,False,1,0,False,False,False,CANDIDATE_ONLY
+Sutimalac,XDlIIL-IQs67fj2kWD329g,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
+W3STY,NN1Nxz06Rx2whmG4JDY3cA,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,False,False,CANDIDATE_ONLY
+W3STY,NN1Nxz06Rx2whmG4JDY3cA,Rey,GLREY,True,1,1,True,False,False,DEF
+xanzibar,pXZX3amfSKysP3C_YxChCQ,Supreme Leader Kylo Ren,SUPREMELEADERKYLOREN,True,4,4,False,False,False,CANDIDATE_ONLY
+xanzibar,pXZX3amfSKysP3C_YxChCQ,Sith Eternal Emperor,SITHPALPATINE,True,1,0,False,False,False,CANDIDATE_ONLY
